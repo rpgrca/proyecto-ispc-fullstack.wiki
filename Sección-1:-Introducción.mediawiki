@@ -3,12 +3,49 @@
 Este documento es una Especificación de Requisitos de Software (ERS) para el Sistema de Información para la gestión de procesos y control de un sitio de subastas. Esta especificación se ha estructurado basándose en las directrices dadas por el estándar ''IEEE Práctica Recomendada para Especificaciones de Requisitos de Software ANSI/IEEE 830, 1998''.
 
 === Propósito ===
+''TODO''
 
 === Alcance ===
+''TODO''
 
 === Personal involucrado ===
+{|
+! Nombre
+| Roberto Alfonso
+|-
+! Rol
+| Desarrollador / Scrum Master
+|-
+! Categoría Profesional
+|
+|-
+! Responsabilidad
+| Coordinación, desarrollo
+|-
+! Información de contacto
+| roberto.carlos.alfonso@gmail.com
+|}
 
 === Definiciones, acrónimos y abreviaturas ===
+{|
+! Nombre
+! Descripción
+|-
+| Subasta
+| El proceso por el martillero vende un lote de un consignatario a un pujador.
+|-
+| Lote
+| Producto cuyo dueño, el consignatario, pretende vender en una subasta.
+|-
+| Martillero
+| Persona que utilizará el sistema para gestionar las subastas, aceptar consignaciones y cobrar a los pujadores que ganen un lote.
+|-
+| Consignatario
+| Dueño de un lote a ser vendido en la subasta y que utilizará el sistema para ver el resultado y cobrar el dinero.
+|-
+| Oferta
+| Acción por parte de un pujador para subir el precio del lote confirmando su intención de obtenerlo.
+|}
 
 === Referencias ===
 
