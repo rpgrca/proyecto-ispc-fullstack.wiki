@@ -1,0 +1,19 @@
+== Perspectiva del producto ==
+''TODO, por ejemplo El sistema .... será un producto diseñado para trabajar en entornos WEB, lo que permitirá su utilización de forma rápida y eficaz, además...''
+
+== Características de los usuarios ==
+{|
+! Tipo de usuario
+| Martillero
+|-
+! Formación
+| Manejo de herramientas informáticas
+|-
+! Actividades
+| Control y manejo del sistema en general, alta y baja de lotes, alta y baja de consignatarios, creación de subastas, etc.
+|}
+
+== Restricciones ==
+''TODO, por ejemplo
+* Interfaz para ser usada con internet (solamente o puede ser de escritorio).
+* Lenguajes y tecnologías en uso: HTML, JavaScript...''
