@@ -1,0 +1,19 @@
+== Proyecto ISPC Full-Stack ==
+
+Somos el grupo 14, y presentamos el proyecto sobre un Sitio de Subastas.
+
+== Participantes ==
+
+* Roberto Carlos Alfonso (Scrum Master)
+* María Celeste Ahumada
+* Natalia Beatriz Álvarez
+* Ingrid Alcocer
+* Claudia Bottero
+* Brian Alexis Almada
+* Ruth Ester Cabrera
+* Enzo Ezequiel Valdez
+* Rocío Ester Cappellano Díaz
+* Andrea Silvana Mardones
+
+== Referencias ==
+* [[Especificación de requisitos de software]]
