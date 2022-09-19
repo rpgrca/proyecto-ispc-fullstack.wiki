@@ -1,6 +1,6 @@
 == Product Backlog ==
 * [/rpgrca/proyecto-ispc-fullstack/issues/5 #US01]: Como usuario nuevo cuando quiero usar el sitio entonces tengo que registrarme con correo electrónico y contraseña
-* #US02: Como usuario existente cuando quiero usar el sitio entonces tengo que loguearme con correo electrónico y contraseña
+* [/rpgrca/proyecto-ispc-fullstack/issues/10 #US02]: Como usuario existente cuando quiero usar el sitio entonces tengo que loguearme con correo electrónico y contraseña
 * #US03: Como usuario si me olvidé mi contraseña entonces puedo pedirle al sistema que me envíe un vínculo a mi cuenta de correo para generar una clave nueva
 
 == Sprints ==
