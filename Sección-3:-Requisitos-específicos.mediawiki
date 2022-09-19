@@ -1,6 +1,5 @@
 == Product Backlog ==
-* #US01: Como usuario nuevo cuando quiero usar el sitio entonces tengo que registrarme
-* #US02: Como usuario nuevo cuando quiero registrarme entonces ingreso mi correo electrónico y una contraseña
+* [[/rpgrca/proyecto-ispc-fullstack/issues/5 #US01]]: Como usuario nuevo cuando quiero usar el sitio entonces tengo que registrarme con correo electrónico y contraseña
 * #US03: Como usuario existente cuando quiero usar el sitio entonces tengo que loguearme
 * #US04: Como usuario cuando quiero loguearme entonces tengo que ingresar mi correo electrónico y contraseña
 * #US05: Como usuario si me olvidé mi contraseña entonces puedo pedirle al sistema que me envíe un vínculo a mi cuenta de correo para generar una clave nueva
