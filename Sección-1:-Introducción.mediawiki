@@ -26,6 +26,23 @@ Este documento es una Especificación de Requisitos de Software (ERS) para el Si
 | roberto.carlos.alfonso@gmail.com
 |}
 
+{|
+! Nombre
+| Natalia Alvarez
+|-
+! Rol
+| Desarrolladora / Colaboradora
+|-
+! Categoría Profesional
+|
+|-
+! Responsabilidad
+| Desarrollo
+|-
+! Información de contacto
+| natalia.humanista@gmail.com
+|}
+
 === Definiciones, acrónimos y abreviaturas ===
 {|
 ! Nombre
