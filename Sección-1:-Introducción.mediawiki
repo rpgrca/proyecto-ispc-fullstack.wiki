@@ -43,6 +43,24 @@ Este documento es una Especificación de Requisitos de Software (ERS) para el Si
 | natalia.humanista@gmail.com
 |}
 
+{|
+! Nombre
+|Celeste Ahumada
+|-
+! Rol
+| Desarrolladora / Colaboradora
+|-
+! Categoría Profesional
+|
+|-
+! Responsabilidad
+| Desarrollo
+|-
+! Información de contacto
+| ahumadamariaceleste@gmail.com
+|}
+
+
 === Definiciones, acrónimos y abreviaturas ===
 {|
 ! Nombre
