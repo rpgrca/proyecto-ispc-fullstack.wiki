@@ -16,9 +16,6 @@ El presente documento tiene como propósito definir las especificaciones funcion
 ! Rol
 | Desarrollador / Scrum Master
 |-
-! Categoría Profesional
-|
-|-
 ! Responsabilidad
 | Coordinación, desarrollo
 |-
@@ -33,9 +30,6 @@ El presente documento tiene como propósito definir las especificaciones funcion
 ! Rol
 | Desarrolladora / Colaboradora
 |-
-! Categoría Profesional
-|
-|-
 ! Responsabilidad
 | Desarrollo
 |-
@@ -49,9 +43,6 @@ El presente documento tiene como propósito definir las especificaciones funcion
 |-
 ! Rol
 | Desarrolladora / Colaboradora
-|-
-! Categoría Profesional
-|
 |-
 ! Responsabilidad
 | Desarrollo
