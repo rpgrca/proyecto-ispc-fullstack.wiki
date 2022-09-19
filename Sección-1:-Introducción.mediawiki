@@ -3,7 +3,7 @@
 Este documento es una Especificación de Requisitos de Software (ERS) para el Sistema de Información para la gestión de procesos y control de un sitio de subastas. Esta especificación se ha estructurado basándose en las directrices dadas por el estándar ''IEEE Práctica Recomendada para Especificaciones de Requisitos de Software ANSI/IEEE 830, 1998''.
 
 === Propósito ===
-El presente documento tiene como propósito definir las especificaciones funcionales para el desarrollo de un sistema de información web que permitirá al usuario (''martillero'', ver [[#Definiciones, acrónimos y abreviaturas definiciones]]) coordinar ''subastas'' entre varios ''pujadores'' a partir de ''lotes'' entregados por ''consignatarios''.
+El presente documento tiene como propósito definir las especificaciones funcionales para el desarrollo de un sistema de información web que permitirá al usuario (''martillero'', ver [[Sección 1: Introducción#definiciones-acrónimos-y-abreviaturas|Definiciones, acrónimos y abreviaturas definiciones]]) coordinar ''subastas'' entre varios ''pujadores'' a partir de ''lotes'' entregados por ''consignatarios''.
 
 === Alcance ===
 ''TODO''
