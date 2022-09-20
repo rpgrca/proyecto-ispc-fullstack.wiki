@@ -79,6 +79,19 @@ Esta especificación está dirigida al usuario principal del sistema y contendr�
 | ingrid.alcocer8@gmail.com
 |}
 
+{|
+! Nombre
+| Brian Almada
+|-
+! Rol
+| Desarrollador / Colaborador
+|-
+! Responsabilidad
+| Desarrollo
+|-
+! Información de contacto
+| brianalexisalmada84@gmail.com
+|}
 
 === Definiciones, acrónimos y abreviaturas ===
 {|
