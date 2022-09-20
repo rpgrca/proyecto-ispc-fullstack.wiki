@@ -65,6 +65,20 @@ Esta especificación está dirigida al usuario principal del sistema y contendr�
 | ezequiel.thiago.2602@gmail.com
 |}
 
+{|
+! Nombre
+| Ingrid Alcocer
+|-
+! Rol
+| Desarrollador / Colaboradora
+|-
+! Responsabilidad
+| Desarrollo
+|-
+! Información de contacto
+| ingrid.alcocer8@gmail.com
+|}
+
 
 === Definiciones, acrónimos y abreviaturas ===
 {|
