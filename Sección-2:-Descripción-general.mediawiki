@@ -1,5 +1,5 @@
 == Perspectiva del producto ==
-''TODO, por ejemplo El sistema .... será un producto diseñado para trabajar en entornos WEB, lo que permitirá su utilización de forma rápida y eficaz, además...''
+El sistema será un producto diseñado para trabajar en entornos web. Contendrá autenticación de pujadores, posibilidad de crear nuevos pujadores, dar de alta consignatarios, coordinar subastas y aceptar la puja ganadora.
 
 == Características de los usuarios ==
 {|
