@@ -51,6 +51,20 @@ El presente documento tiene como propósito definir las especificaciones funcion
 | ahumadamariaceleste@gmail.com
 |}
 
+{|
+! Nombre
+| Enzo Valdez
+|-
+! Rol
+| Desarrollador / Colaborador
+|-
+! Responsabilidad
+| Desarrollo
+|-
+! Información de contacto
+| ezequiel.thiago.2602@gmail.com
+|}
+
 
 === Definiciones, acrónimos y abreviaturas ===
 {|
