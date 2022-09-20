@@ -70,7 +70,7 @@ Esta especificación está dirigida al usuario principal del sistema y contendr�
 | Ingrid Alcocer
 |-
 ! Rol
-| Desarrollador / Colaboradora
+| Desarrolladora / Colaboradora
 |-
 ! Responsabilidad
 | Desarrollo
