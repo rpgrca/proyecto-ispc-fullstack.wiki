@@ -6,7 +6,7 @@ Este documento es una Especificación de Requisitos de Software (ERS) para el Si
 El presente documento tiene como propósito definir las especificaciones funcionales para el desarrollo de un sistema de información web que permitirá al usuario (''martillero'', ver [[Sección 1: Introducción#definiciones-acrónimos-y-abreviaturas|Definiciones, acrónimos y abreviaturas definiciones]]) coordinar ''subastas'' entre varios ''pujadores'' a partir de ''lotes'' entregados por ''consignatarios''.
 
 === Alcance ===
-''TODO''
+Esta especificación está dirigida al usuario principal del sistema y contendrá los requerimientos analizados y acordados con el usuario como así información técnica sobre el proceso de desarrollo en sí.
 
 === Personal involucrado ===
 {|
