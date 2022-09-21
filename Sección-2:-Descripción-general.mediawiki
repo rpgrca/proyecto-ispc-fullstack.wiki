@@ -13,6 +13,28 @@ El sistema será un producto diseñado para trabajar en entornos web. Contendrá
 | Control y manejo del sistema en general, alta y baja de lotes, alta y baja de consignatarios, creación de subastas, etc.
 |}
 
+{|
+! Tipo de usuario
+| Pujador
+|-
+! Formación
+| Manejo de entornos web
+|-
+! Actividades
+| Revisar el catálogo, seleccionar lotes como favoritos, pujar por lotes, revisar compras, etc.
+|}
+
+{|
+! Tipo de usuario
+| Consignatario
+|-
+! Formación
+| Manejo de entornos web
+|-
+! Actividades
+| Revisar descripción de lotes, proponer lotes, revisar ventas y saldos, etc.
+|}
+
 == Restricciones ==
 ''TODO, por ejemplo
 * Interfaz para ser usada con internet (solamente o puede ser de escritorio).
