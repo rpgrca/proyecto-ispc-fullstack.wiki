@@ -98,6 +98,15 @@ Esta especificación está dirigida al usuario principal del sistema y contendr�
 ! Nombre
 ! Descripción
 |-
+| ERS
+| Especificación de Requisitos de Software
+|-
+| RF
+| Requerimiento Funcional
+|-
+| RNF
+| Requerimiento No Funcional
+|-
 | Subasta
 | El proceso por el martillero vende un lote de un consignatario a un pujador.
 |-
