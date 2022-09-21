@@ -132,3 +132,6 @@ Esta especificación está dirigida al usuario principal del sistema y contendr�
 | Standard IEEE 830 - 1998
 | IEEE
 |}
+
+=== Resumen ===
+''TODO'': Breve resumen de las secciones del documento.
