@@ -108,19 +108,19 @@ Esta especificación está dirigida al usuario principal del sistema y contendr�
 | Requerimiento No Funcional
 |-
 | Subasta
-| El proceso por el martillero vende un lote de un consignatario a un pujador.
+| El proceso por el cual el martillero vende un lote de un consignatario a un pujador
 |-
 | Lote
-| Producto cuyo dueño, el consignatario, pretende vender en una subasta.
+| Producto cuyo dueño, el consignatario, pretende vender en una subasta
 |-
 | Martillero
-| Persona que utilizará el sistema para gestionar las subastas, aceptar consignaciones y cobrar a los pujadores que ganen un lote.
+| Persona que utilizará el sistema para gestionar las subastas, aceptar consignaciones y cobrar a los pujadores que ganen un lote
 |-
 | Consignatario
-| Dueño de un lote a ser vendido en la subasta y que utilizará el sistema para ver el resultado y cobrar el dinero.
+| Dueño de un lote a ser vendido en la subasta y que utilizará el sistema para ver el resultado y cobrar el dinero
 |-
 | Oferta
-| Acción por parte de un pujador para subir el precio del lote confirmando su intención de obtenerlo.
+| Acción por parte de un pujador para subir el precio del lote confirmando su intención de obtenerlo
 |}
 
 === Referencias ===
