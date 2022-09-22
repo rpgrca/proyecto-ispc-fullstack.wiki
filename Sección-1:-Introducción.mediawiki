@@ -104,7 +104,7 @@ Esta especificación está dirigida al usuario principal del sistema y contendr�
 | Desarrollo
 |-
 ! Información de contacto
-| ![imagen](https://user-images.githubusercontent.com/37263110/191738738-3ccf5b30-80ca-40d8-841b-8213ae8cf935.png)
+| ![none](https://user-images.githubusercontent.com/37263110/191738738-3ccf5b30-80ca-40d8-841b-8213ae8cf935.png)
 |}
 
 === Definiciones, acrónimos y abreviaturas ===
