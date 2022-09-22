@@ -93,6 +93,20 @@ Esta especificación está dirigida al usuario principal del sistema y contendr�
 | brianalexisalmada84@gmail.com
 |}
 
+{|
+! Nombre
+| Claudia Bottero
+|-
+! Rol
+| Desarrolladora / Colaboradora
+|-
+! Responsabilidad
+| Desarrollo
+|-
+! Información de contacto
+| ![imagen](https://user-images.githubusercontent.com/37263110/191738738-3ccf5b30-80ca-40d8-841b-8213ae8cf935.png)
+|}
+
 === Definiciones, acrónimos y abreviaturas ===
 {|
 ! Nombre
