@@ -7,7 +7,7 @@ Somos el grupo 14, y presentamos el proyecto sobre un Sitio de Subastas.
 * Roberto Carlos Alfonso (Scrum Master)
 * María Celeste Ahumada
 * Natalia Beatriz Álvarez
-* Ingrid Alcocer
+* Ingrid Emilse Alcocer
 * Claudia Bottero
 * Brian Alexis Almada
 * Ruth Ester Cabrera
