@@ -36,6 +36,9 @@ El sistema será un producto diseñado para trabajar en entornos web. Contendrá
 |}
 
 == Restricciones ==
-''TODO, por ejemplo
-* Interfaz para ser usada con internet (solamente o puede ser de escritorio).
-* Lenguajes y tecnologías en uso: HTML, JavaScript...''
+
+* Interfaz para ser usada con internet.
+* Lenguajes y tecnologías en uso: HTML y JavaScript.
+* Los servidores deben ser capaces de atender consultas concurrentemente.
+* El sistema se diseñará según un modelo cliente/servidor.
+* El sistema deberá tener un diseño e implementación sencilla, independiente de la plataforma o del lenguaje de programación.
