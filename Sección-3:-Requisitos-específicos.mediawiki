@@ -4,6 +4,7 @@
 * [/rpgrca/proyecto-ispc-fullstack/issues/21 #US03]: Como usuario si me olvidé mi contraseña entonces puedo pedirle al sistema que me envíe un vínculo a mi cuenta de correo para generar una clave nueva.
 * [/rpgrca/proyecto-ispc-fullstack/issues/26 #US04]: Como visitante quiero tener visible el catálogo de subastas para elegir los productos por los que podría pujar
 * #US05: Como usuario una vez que ingreso al sitio quiero tener visible el menú de navegación del sitio
+* [/rpgrca/proyecto-ispc-fullstack/issues/34 #US06]: Como usuario Martillero quiero poder acceder como administrador para editar los contenidos
 
 == Sprints ==
 {|
