@@ -95,6 +95,21 @@ Esta especificación está dirigida al usuario principal del sistema y contendr�
 
 {|
 ! Nombre
+| Rocio Ester Cappellano Díaz 
+|-
+! Rol
+| Desarrolladora / Colaboradora
+|-
+! Responsabilidad
+| Desarrollo
+|-
+! Información de contacto
+| cappellanorocio500@gmail.com
+|}
+
+
+{|
+! Nombre
 | Claudia Bottero
 |-
 ! Rol
