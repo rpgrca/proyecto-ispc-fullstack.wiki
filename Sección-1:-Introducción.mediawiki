@@ -119,17 +119,22 @@ Esta especificación está dirigida al usuario principal del sistema y contendr�
 | Desarrollo
 |-
 ! Información de contacto 
-{|Nombre 
-|Andrea Silvana Mardones
+
+|}
+
+
+{|
+!  Nombre 
+|  Andrea Silvana Mardones
 |-
-!Rol
-|Desarrolladora/Colaboradora 
+!  Rol
+|  Desarrolladora/Colaboradora 
 |-
-!Responsabilidad 
-|Desarrollo 
+!  Responsabilidad 
+|  Desarrollo 
 |-
-|información de contacto 
-|andreasilvanamardones22@gmail.com 
+| Información de contacto 
+| andreasilvanamardones22@gmail.com 
 |}
 
 |  [[https://user-images.githubusercontent.com/37263110/191738738-3ccf5b30-80ca-40d8-841b-8213ae8cf935.png|alt=none]]
