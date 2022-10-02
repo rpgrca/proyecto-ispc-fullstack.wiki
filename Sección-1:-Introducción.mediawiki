@@ -119,9 +119,8 @@ Esta especificación está dirigida al usuario principal del sistema y contendr�
 | Desarrollo
 |-
 ! Información de contacto 
-|clotibotero@yahoo.com 
+|  [[https://user-images.githubusercontent.com/37263110/191738738-3ccf5b30-80ca-40d8-841b-8213ae8cf935.png|alt=none]]
 |}
-
 
 {|
 !  Nombre 
@@ -135,9 +134,6 @@ Esta especificación está dirigida al usuario principal del sistema y contendr�
 |-
 | Información de contacto 
 | andreasilvanamardones22@gmail.com 
-|}
-
-|  [[https://user-images.githubusercontent.com/37263110/191738738-3ccf5b30-80ca-40d8-841b-8213ae8cf935.png|alt=none]]
 |}
 
 === Definiciones, acrónimos y abreviaturas ===
