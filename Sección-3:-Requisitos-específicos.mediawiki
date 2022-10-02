@@ -10,7 +10,7 @@
 * [/rpgrca/proyecto-ispc-fullstack/issues/50 #US09]: Como consignatario o pujador cuando quiero editar mi información personal entonces tengo que hacerlo desde mi perfil.
 * [/rpgrca/proyecto-ispc-fullstack/issues/59 #US10]: Como consignatario cuando quiero ver el estado de mis lotes entonces tengo que ir a la página de lotes propios.
 * [/rpgrca/proyecto-ispc-fullstack/issues/69 #US11]: Como pujador cuando quiero ver mis compras entonces tengo que ir a la página de compras realizadas.
-* #US12: Como martillero cuando quiero agregar un consignatario nuevo entonces tengo que ir a la página de creación de consignatarios.
+* [/rpgrca/proyecto-ispc-fullstack/issues/73 #US12]: Como martillero cuando quiero agregar un consignatario nuevo entonces tengo que ir a la página de creación de consignatarios.
 * #US13: Como martillero cuando quiero agregar un lote para subastar entonces tengo que ir a la página de creación de lotes.
 * #US14: Como martillero cuando quiero abrir una subasta entonces tengo que ir a la página de subastas.
 * #US15: Como martillero cuando quiero subastar un lote entonces tengo que ir a la página de subastas y subastar el lote.
