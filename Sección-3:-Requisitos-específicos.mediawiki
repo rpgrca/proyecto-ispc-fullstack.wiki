@@ -3,7 +3,7 @@
 * [/rpgrca/proyecto-ispc-fullstack/issues/10 #US02]: Como usuario existente cuando quiero usar el sitio entonces tengo que loguearme con correo electrónico y contraseña
 * [/rpgrca/proyecto-ispc-fullstack/issues/21 #US03]: Como usuario si me olvidé mi contraseña entonces puedo pedirle al sistema que me envíe un vínculo a mi cuenta de correo para generar una clave nueva.
 * [/rpgrca/proyecto-ispc-fullstack/issues/26 #US04]: Como visitante quiero tener visible el catálogo de subastas para elegir los productos por los que podría pujar
-* #US05: Como usuario una vez que ingreso al sitio quiero tener visible el menú de navegación del sitio
+* [/rpgrca/proyecto-ispc-fullstack/issues/65 #US05]: Como usuario una vez que ingreso al sitio quiero tener visible el menú de navegación del sitio
 * [/rpgrca/proyecto-ispc-fullstack/issues/34 #US06]: Como usuario Martillero quiero poder acceder como administrador para editar los contenidos
 * [/rpgrca/proyecto-ispc-fullstack/issues/40 #US07]: Como visitante cuando quiero contactar al dueño del sitio entonces tengo que utilizar el formulario de contacto.
 * [/rpgrca/proyecto-ispc-fullstack/issues/46 #US08]: Como consignatario o pujador cuando quiero contactar al dueño del sitio entonces tengo que utilizar el formulario de contacto.
