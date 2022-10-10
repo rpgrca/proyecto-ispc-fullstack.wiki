@@ -15,10 +15,27 @@ En backlog están las tareas que quedaron para el próximo Sprint, no se deben h
 
 == Sobre el flujo de trabajo ==
 # Asignarse la tarea (no la historia de usuario) que esté en estado To Do. Con eso se toma responsabilidad de terminar esa tarea.
+
+[[https://user-images.githubusercontent.com/15602473/194906951-23625394-0512-49aa-96aa-8e2fb63d2c7f.png]]
+
 # Cuando se empieza a trabajar en la tarea, cambiarla a estado In Progress para indicarle al equipo que en este momento está trabajando en eso.
+
+[[https://user-images.githubusercontent.com/15602473/194907646-0008ea5f-ec87-43e3-bd61-c63aba6eada0.png]]
+
 # Crear una rama utilizando la opción de Github para esa tarea. Una rama no es un directorio, seguir las instrucciones de Github.
+
+[[https://user-images.githubusercontent.com/15602473/194907864-c8a60135-e640-4a7d-8377-d364dcbcadf1.png]]
+[[https://user-images.githubusercontent.com/15602473/194907800-ea165178-0257-4aba-9663-e6523582032c.png]]
+
 # En la máquina local no es necesario crear directorios, simplemente se trabaja viendo cómo debería quedar los archivos al final. El trabajo es del equipo completo, no individual por consiguiente no es necesario separar lo que hace cada uno en directorios individuales o por tareas.
 # Al finalizar realizar un push de la rama.
-# Luego del push al entrar a Github les dirá que hubo cambios y que pueden crear un pull request. Hacerlo, pueden asignar como reviewer a Roberto o a alguien más para que verifique que el código está correcto y realice la mezcla o mergeo con la rama dev.
+
+[[https://user-images.githubusercontent.com/15602473/194908808-116c351b-b275-4de7-8613-207dc44b4376.png]]
+
+# Luego del push al entrar a Github les dirá que hubo cambios y que pueden crear un pull request.
+
+[[https://user-images.githubusercontent.com/15602473/194908941-5689ba46-61b1-41ef-9a7f-099a4fe7457f.png]]
+
+# Hacerlo, pueden asignar como reviewer a Roberto o a alguien más para que verifique que el código está correcto y realice la mezcla o mergeo con la rama dev.
 # Recién después de que el código haya sido aceptado y mergeado borrar la rama local en su máquina.
 # Jamás subir código directamente a main, jamás usar file upload ya que se pierde el historial local de cambios, y en lo posible utilizar pull requests en lugar de pushear directamente a dev para poder tener code review (revisión de código) sobre los cambios a través del pull request.
