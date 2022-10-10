@@ -1,0 +1,11 @@
+El objetivo de este manual es documentar diversas confusiones y errores que hemos tenido en el transcurso del desarrollo para intentar que no vuelvan a suceder.
+
+== Sobre los archivos HTML ==
+=== Ubicación ===
+Todos los archivos HTML se encuentran al día de hoy dentro del directorio sitio ya que ese directorio será el que se suba al servidor para poder tener el sitio online. Cualquier archivo que no esté dentro de ese directorio (o algunos de sus directorios internos) no será publicado y por consiguiente no podrá ser accedido por el usuario final.
+
+=== Nombres ===
+Los nombres de los archivos html serán en minúsculas y sin espacios, en lo posible de una palabra de longitud o tal vez dos palabras si hubiese una confusión respecto al uso. Algunos servidores web diferencias mayúsculas de minúsculas, por consiguiente www.sitio.com/pagina podría ser accedido pero www.sitio.com/Pagina no, por consiguiente es importante que siempre se utilicen las minúsculas. Por otro lado los espacios pueden crear problemas con los servidores por lo que para ahorrar problemas no se utilizarán. Tampoco se pueden utilizar símbolos que tienen significado especial en archivos en disco o sitios web, por ejemplo :, /, #, ?, etc.
+
+== Sobre los responsables de una tarea ==
+A partir de una historia de usuario (de una necesidad del usuario final) se crean tareas las cuales, una vez completadas, harán que la historia de usuario esté finalizada. La historia de usuario es una guía sobre lo que hay que hacer y el que se asigna una historia de usuario toma responsabilidad por que se finalice la historia, sin embargo los que se asignan las tareas individuales son los responsables de terminar esas tareas.
