@@ -8,7 +8,7 @@ El presente documento tiene como propósito definir las especificaciones funcion
 === Alcance ===
 Esta especificación está dirigida al usuario principal del sistema y contendrá los requerimientos analizados y acordados con el usuario como así información técnica sobre el proceso de desarrollo en sí.
 
-El sistema permitirá al usuario martillero crear subastas donde podrá poner en venta lotes consignados por usuarios consignatarios que hayan sido aceptado y dados de alta por el usuario martillero. En las subastas los usuarios pujadores podrán pujar por dichos lotes, siendo el dueño de la última puja el ganador del lote.
+El sistema permitirá al usuario martillero dar de alta consignatarios, quienes consignarán artículos propios al martillero para la venta. El sistema también permitirá al usuario martillero crear subastas para poner en venta dichos artículos como lotes. En dichas subastas los usuarios pujadores podrán pujar por dichos lotes, siendo el dueño de la última puja el ganador del lote.
 
 El solo hecho de utilizar el sistema debería ser suficiente para darle credibilidad a la subasta al no existir información oculta que permita al martillero influir en la subasta ya sea no vendiendo un lote por debajo de un precio esperado por el consignatario ni tampoco podrá comunicarse con pujadores durante la contienda.
 
@@ -17,6 +17,7 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 * Tampoco permitirá a los consignatarios o pujadores comunicarse entre ellos, se podrán únicamente comunicar con el martillero a través del formulario de contacto.
 * No permitirá al consignatario influir en el precio del lote, el martillero decide el precio base al cual se venderá.
 * No soportará precio de reserva por debajo del cual el lote no se vende.
+* No permitirá que los usuarios borren sus cuentas.
 
 === Personal involucrado ===
 {|
