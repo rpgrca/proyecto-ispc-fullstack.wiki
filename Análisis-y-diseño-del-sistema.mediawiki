@@ -46,3 +46,6 @@ De acuerdo a la Especificación de Requisitos del Sistema, el sistema permitirá
 
 * El diagrama completo:
 [[https://user-images.githubusercontent.com/15602473/195484511-53dcf55c-1431-4262-a219-af83020e3509.png]]
+
+* [[Diagrama de colaboración entre objetos]]
+* [[Vista del sistema]]
