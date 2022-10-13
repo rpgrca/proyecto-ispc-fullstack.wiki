@@ -40,12 +40,11 @@ De acuerdo a la Especificación de Requisitos del Sistema, el sistema permitirá
 * Una subasta es creada por el martillero para la venta de un conjunto de lotes a través de pujas por parte de pujadores.
 [[https://user-images.githubusercontent.com/15602473/195481312-7a3166c9-65fe-4a18-8af4-273d55f64bbc.png]]
 
-  5. Qué es una venta?
-     Una venta es una puja ganadora de un lote.
+* Una venta es la puja ganadora de un lote.
+[[https://user-images.githubusercontent.com/15602473/195482355-5aab37ca-b072-4e37-b49f-aee801892157.png]]
 
-     +------+1    0-1 +-------+
-     | Puja |-------> | Venta |
-     +------+         +-------+
+El diagrama completo:
+
 
 
 == Vista ==
