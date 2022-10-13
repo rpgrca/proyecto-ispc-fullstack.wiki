@@ -29,22 +29,23 @@ De acuerdo a la Especificación de Requisitos del Sistema, el sistema permitirá
 == Relaciones entre los modelos del sistema ==
 
 * Una puja es la relación entre un pujador y un lote por un monto determinado.
-[[https://user-images.githubusercontent.com/15602473/195478981-0533107f-179e-4399-821f-dc33c7e2f93b.png]]
+[[https://user-images.githubusercontent.com/15602473/195485815-f2411da6-c4dd-42d4-a362-19d30bb3bbb6.png]]
 
 * Un lote es la relación entre una subasta y un artículo consignado.
-[[https://user-images.githubusercontent.com/15602473/195479545-d9e4639a-ac01-4ad6-b57f-84c26bd1443f.png]]
+[[https://user-images.githubusercontent.com/15602473/195485970-11b9e4be-bfcb-4bf5-8287-39c37dc86024.png]]
+
 
 * Un artículo es mercadería consignada al martillero por parte del consignatario.
-[[https://user-images.githubusercontent.com/15602473/195480691-7d833224-c304-42fe-9d8a-95ddf54d7a79.png]]
+[[https://user-images.githubusercontent.com/15602473/195485250-c7f8f74c-9bc4-4e8d-9208-6c871805c81a.png]]
 
-* Una subasta es creada por el martillero para la venta de un conjunto de lotes a través de pujas por parte de pujadores.
-[[https://user-images.githubusercontent.com/15602473/195481312-7a3166c9-65fe-4a18-8af4-273d55f64bbc.png]]
+* Una subasta es la venta de un conjunto de lotes a través de pujas por parte de pujadores.
+[[https://user-images.githubusercontent.com/15602473/195485521-64e5d032-7818-4917-a472-3f10aa5bd385.png]]
 
 * Una venta es la puja ganadora de un lote.
-[[https://user-images.githubusercontent.com/15602473/195482355-5aab37ca-b072-4e37-b49f-aee801892157.png]]
+[[https://user-images.githubusercontent.com/15602473/195485658-9d7db2c5-0c4e-4303-9954-b5013a9bea94.png]]
 
-El diagrama completo:
-
+* El diagrama completo:
+[[https://user-images.githubusercontent.com/15602473/195484511-53dcf55c-1431-4262-a219-af83020e3509.png]]
 
 
 == Vista ==
