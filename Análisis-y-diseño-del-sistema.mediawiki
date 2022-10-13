@@ -28,27 +28,17 @@ De acuerdo a la Especificación de Requisitos del Sistema, el sistema permitirá
 
 == Relaciones entre los modelos del sistema ==
 
-# Una puja es la relación entre un pujador y un lote por un monto determinado.
-
+* Una puja es la relación entre un pujador y un lote por un monto determinado.
 [[https://user-images.githubusercontent.com/15602473/195478981-0533107f-179e-4399-821f-dc33c7e2f93b.png]]
 
-# Un lote es la relación entre una subasta y un artículo consignado.
-
+* Un lote es la relación entre una subasta y un artículo consignado.
 [[https://user-images.githubusercontent.com/15602473/195479545-d9e4639a-ac01-4ad6-b57f-84c26bd1443f.png]]
 
-  3. Qué es un artículo?
-     Un artículo es mercadería del consignatario a vender
+* Un artículo es mercadería consignada al martillero por parte del consignatario.
+[[https://user-images.githubusercontent.com/15602473/195480691-7d833224-c304-42fe-9d8a-95ddf54d7a79.png]]
 
-     +---------------+1      * +----------+
-     | Consignatario |-------> | Artículo |
-     +---------------+         +----------+
-
-  4. Qué es una subasta?
-     Una subasta es la venta de un conjunto de lotes a través de pujas por parte de pujadores.
-
-     +------+*      1+---------+
-     | Lote |------->| Subasta |
-     +------+        +---------+
+* Una subasta es creada por el martillero para la venta de un conjunto de lotes a través de pujas por parte de pujadores.
+[[https://user-images.githubusercontent.com/15602473/195481312-7a3166c9-65fe-4a18-8af4-273d55f64bbc.png]]
 
   5. Qué es una venta?
      Una venta es una puja ganadora de un lote.
