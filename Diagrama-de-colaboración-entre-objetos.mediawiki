@@ -1,20 +1,3 @@
-== Definición del modelo del sistema ==
-
-* Usuario: Existen tres tipos de usuarios en el sistema, a saber:
-** ''Martillero'' (único en el sistema y que tiene jerarquía de administrador, creado al momento de instalar el sistema)
-** ''Consignatario'' (cuyas cuentas son creadas por el usuario ''Martillero'')
-** ''Pujador'' (cuyas cuentas son creadas por los pujadores mediante la página de registración).
-
-* Artículo: Un artículo representa un objeto presentado por el consignatario al martillero cuyo estado ha sido verificado, tasado e ingresado al sistema pero que todavía no ha sido puesto en subasta.
-
-* Lote: Es un artículo puesto a la venta en la siguiente subasta.
-
-* Subasta: Es el proceso por el cual una lista de lotes es presentada a los pujadores en un orden predeterminado donde cada uno puede ser vendido a la puja más alta o puede quedar vacante.
-
-* Puja: Es la acción por parte del pujador de aumentar el precio del lote actual a la venta.
-
-* Venta: Es la puja más alta para un determinado lote que ha sido aceptada por el martillero.
-
 == Diagrama de colaboración entre clases ==
 
 * Una puja es la relación entre un pujador y un lote por un monto determinado.
