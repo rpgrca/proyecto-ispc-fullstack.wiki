@@ -29,4 +29,5 @@ De acuerdo a la Especificación de Requisitos del Sistema, el sistema permitirá
 
 == Secciones ==
 * [[Diagrama de colaboración entre clases]]
+* [[Diagrama de clases]]
 * [[Vista del sistema]]
