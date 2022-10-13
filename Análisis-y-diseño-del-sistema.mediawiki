@@ -10,5 +10,6 @@ De acuerdo a la Especificación de Requisitos del Sistema, el sistema permitirá
 # No soportará precio de reserva por debajo del cual el lote no se venda.
 # No permitirá baja de usuarios.
 
+== Secciones ==
 * [[Diagrama de colaboración entre objetos]]
 * [[Vista del sistema]]
