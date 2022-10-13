@@ -26,21 +26,15 @@ De acuerdo a la Especificación de Requisitos del Sistema, el sistema permitirá
 
 * Venta: Es la puja más alta para un determinado lote que ha sido aceptada por el martillero.
 
+== Relaciones entre los modelos del sistema ==
 
-- Como se interrelacionan los módulos Usuario (Martillero, Consignatario, Pujador), Subasta, Lote, Puja, Venta entre sí
-  1. Qué es una puja?
-     Una puja es el pujador haciendo una oferta por un lote
+# Una puja es la relación entre un pujador y un lote por un monto determinado.
 
-     +---------+1      * +------+ *      1+------+
-     | Pujador |-------> | Puja | <-------| Lote |
-     +---------+         +------+         +------+
+[[https://user-images.githubusercontent.com/15602473/195478981-0533107f-179e-4399-821f-dc33c7e2f93b.png]]
 
-  2. Qué es un lote?
-     Un lote es un artículo de un consignatario puesto a la venta en la subasta
+# Un lote es la relación entre una subasta y un artículo consignado.
 
-     +----------+1      * +------+ *      1+---------+
-     | Artículo |-------> | Lote | <-------| Subasta |
-     +----------+         +------+         +---------+
+[[https://user-images.githubusercontent.com/15602473/195479545-d9e4639a-ac01-4ad6-b57f-84c26bd1443f.png]]
 
   3. Qué es un artículo?
      Un artículo es mercadería del consignatario a vender
