@@ -31,6 +31,6 @@ De acuerdo a la Especificación de Requisitos del Sistema, el sistema permitirá
 * [[Diagrama de colaboración entre clases]]
 * [[Diagrama de clases]]
 * [[Diagrama relacional]]
-* [[Diagrama de entidad-relación]]
+* [[Diagrama entidad-relación]]
 * [[Vista del sistema]]
 * [[Controladores del sistema]]
