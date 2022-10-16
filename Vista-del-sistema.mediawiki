@@ -32,13 +32,9 @@
                     |
                     +---> Subasta de martillero (10)
                     |
-                    +---> ABM pujadores ---+---> Alta de usuario (2)
-                    |                      |
-                    |                      +---> Modificación de usuario -------> Grabar cambios (6)
-                    |
                     +---> AMB consignatarios ---+---> Alta de consignatario (11)
-                    |                           |
-                    |                           +---> Modificación de consignatario -------> Grabar cambios (6)
+                    |
+                    +---> ABM artículos ---+---> Alta de artículo (16)
                     |
                     +---> ABM lotes ---+---> Alta de lote (12)
                     |                  |
