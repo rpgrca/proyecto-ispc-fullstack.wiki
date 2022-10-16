@@ -42,10 +42,6 @@ Las vistas se comunican con los controladores para enviar y recibir comandos e i
 | /api/perfil
 | Modifica los datos personales del usuario actual
 |-
-| Publicidad
-| /api/publicidad
-| Modifica los datos de publicidad en la página principal
-|-
 | Reestablecer
 | /api/reestablecer
 | Recupera las credenciales en caso de haberse olvidado de la clave
@@ -56,5 +52,5 @@ Las vistas se comunican con los controladores para enviar y recibir comandos e i
 |-
 | Subasta
 | /api/subasta
-| Realiza pujas, empezar y terminar con la subasta, declarar un ganador y pasar al siguiente lote, etc
+| Crea una subasta. Realiza pujas, empezar y terminar con la subasta, declarar un ganador y pasar al siguiente lote, etc
 |}
