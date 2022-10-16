@@ -6,6 +6,10 @@ Las vistas se comunican con los controladores para enviar y recibir comandos e i
 | EP
 | Descripción
 |-
+| Articulo
+| /api/articulo
+| Crea artículos de consignatarios
+|-
 | Catalogo
 | /api/catalogo
 | Obtiene un listado de los lotes que serán subastados en la próxima subasta
