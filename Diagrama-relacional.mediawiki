@@ -1,3 +1,6 @@
 == Diagrama relacional ==
 
 [[https://user-images.githubusercontent.com/15602473/195965495-662a3104-7853-47bb-a20c-707229f022f5.png]]
+
+[[https://user-images.githubusercontent.com/106571110/196294357-6bb5641d-ce4e-44c3-b6b4-0210b0a5b053.png]]
+
