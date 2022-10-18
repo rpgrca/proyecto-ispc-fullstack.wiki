@@ -1,0 +1,5 @@
+Información sobre nuestra empresa Almoneda.
+
+== Secciones ==
+* [[Quiénes somos]]
+* [[Servicios]]
