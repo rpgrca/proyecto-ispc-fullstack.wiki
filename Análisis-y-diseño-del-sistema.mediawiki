@@ -34,3 +34,4 @@ De acuerdo a la Especificación de Requisitos del Sistema, el sistema permitirá
 * [[Diagrama entidad-relación]]
 * [[Vista del sistema]]
 * [[Controladores del sistema]]
+* [[Estructura MVC]]
