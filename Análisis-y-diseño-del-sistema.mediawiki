@@ -32,6 +32,7 @@ De acuerdo a la Especificación de Requisitos del Sistema, el sistema permitirá
 * [[Diagrama de clases]]
 * [[Diagrama relacional]]
 * [[Diagrama entidad-relación]]
+* [[Diagrama de casos de uso]]
 * [[Vista del sistema]]
 * [[Controladores del sistema]]
 * [[Estructura MVC]]
