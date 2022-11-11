@@ -1,0 +1,5 @@
+== Video de Presentación ==
+Éste es el video de presentación final para Bidón, el sitio de Subastas que hicimos.
+
+[[https://user-images.githubusercontent.com/15602473/201252060-d0a9d5c7-ba30-4227-a59e-99e531c39070.mp4]]
+
