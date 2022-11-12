@@ -7,46 +7,46 @@ Las vistas se comunican con los controladores para enviar y recibir comandos e i
 | Descripción
 |-
 | Articulo
-| /api/articulo
-| Crea artículos de consignatarios
+| /articulos
+| Crea, modifica, lista y borra artículos de consignatarios
 |-
 | Catalogo
-| /api/catalogo
+| /lotes/
 | Obtiene un listado de los lotes que serán subastados en la próxima subasta
 |-
 | Compras
-| /api/compras
+| /compras
 | Obtiene un listado de las compras realizadas por el pujador actual
 |-
 | Consignaciones
-| /api/consignaciones
+| /articulos/listar
 | Obtiene un listado de artículos entregados por el consignatario
 |-
 | Consignatarios
-| /api/consignatarios
+| /consignatarios
 | Crea consignatarios
 |-
-| Contacto
-| /api/contacto
-| Envía un mensaje privado al administrador del sitio (el martillero)
-|-
 | Login
-| /api/login
+| /login
 | Este controlador permite ingresar al sistema
 |-
-| Perfil
-| /api/perfil
-| Modifica los datos personales del usuario actual
-|-
 | Reestablecer
-| /api/reestablecer
+| /reestablecer
 | Recupera las credenciales en caso de haberse olvidado de la clave
 |-
 | Registración
-| /api/registro
+| /registrar
 | Registra al visitante en el sistema creando una cuenta
 |-
 | Subasta
-| /api/subasta
-| Crea una subasta. Agrega, modifica y borra lotes para la próxima subasta. Realiza pujas, empezar y terminar con la subasta, declarar un ganador y pasar al siguiente lote, etc
+| /subastas
+| Crea una subasta.
+|-
+| Pujar
+| /pujas
+| Crea una puja por un lote
+|-
+| Cerrar lote
+| /lotes/cerrar
+| Cierra un lote y produce una venta
 |}
