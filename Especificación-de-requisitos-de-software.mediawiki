@@ -1,5 +1,5 @@
-Para nuestro grupo de programadores elegimos como nombre de fantasía “Almoneda – Soluciones Tecnológicas”. En los requerimientos expresados en el Sprint 2 se solicita que nos presentemos como grupo de desarrolladores mediante un sitio desarrollado con WordPress, y que debe ser el mismo que se pide como trabajo final en el módulo Sistema de Gestión de Contenidos. Fue necesario compatibilizar los requerimientos de ambos módulos para cumplir con todos los requisitos. 
+Esta colección de artículos se reflejará últimamente en la especificación de requisitos de software.
 
-Nuestro sitio institucional quedó en línea en la siguiente dirección: https://almoneda.online
-
-Se accede a los CV a través del item del menú Integrantes, se menciona el proyecto de Full-Stack en la sección Presentación (la portada del sitio) y el link al FrontEnd de nuestro proyecto de subastas (BidOn) se encuentra en la sección Experiencia laboral.
+* [[Sección 1: Introducción]]
+* [[Sección 2: Descripción general]]
+* [[Sección 3: Requisitos específicos]]
